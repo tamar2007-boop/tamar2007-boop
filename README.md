@@ -1,26 +1,19 @@
-# Hello! I'm Tamar Kalmus 👋
+# Hi, I'm Tamar Kalmus 👋
 
-I am a second-year computer science and software engineering student, passionate about software development, algorithms, and building practical technology solutions.
+Second-year software engineering student. I build web apps and AI tools, and I like testing them properly.
 
-## About Me
-- 🌱 Currently expanding my knowledge in data structures, algorithms, and software design.
-- 💻 Languages & Tech I use: java, Python, JavaScript, C, C#, React, NodeJS, SQL, HTML/CSS, Streamlit, Git & GitHub.
-- 🚀 I love taking on hands-on coding projects, exploring web development, and experimenting with new tools.
-- 🛠️ Working environment: MacBook Pro, Terminal, and modern development workflows.
+## Projects
+
+- **[RAG chat over project docs](https://github.com/tamar2007-boop/rag-project)** – answers questions in Hebrew and English, and chooses between semantic search and structured data. Python, LlamaIndex, Cohere, Pinecone.
+- **[Natural language to CLI agent](https://github.com/tamar2007-boop/Prompt-Engineering)** – 15 test scenarios run on four prompt versions. Safety score went from 10 to 14 out of 15. Python, Gradio, Groq API.
+- **[Recipe site](https://github.com/tamar2007-boop/recipes-app)** – login, favorites, adding recipes and admin permissions. React, Redux Toolkit.
+- **Event guest tracking app** – built for catering. Python, Streamlit, SQLite.
 
 ## Skills
-- **Programming Languages:** Java, C, Python, JavaScript, HTML/CSS, SQL
-- **Frameworks & Tools:** Streamlit, Git, GitHub, SQLite
-- **Languages:** English, Hebrew, Portuguese (Native), Spanish
 
-## Featured Projects & Work
-- 🌐 **Interactive Web & Event Applications:** Developed web apps using Python, Streamlit, and SQLite (such as event guest tracking and language practice tools).
-- 🧩 **Computer Science Coursework:** Implementing data structures, logical problem-solving, and algorithmic solutions in Java and C.
-- 📂 **Version Control:** Managing code repositories, branching, and collaboration using Git and GitHub.
+- **Languages:** Python, Java, JavaScript, C, C#, SQL, HTML/CSS
+- **Tools:** React, Node.js, Streamlit, SQLite, Git
 
-## Goals
-To continue growing as a developer, build robust and effective software solutions, and apply my academic knowledge to real-world, practical projects.
+I speak Hebrew, Portuguese (native), English and some Spanish.
 
-## Let's Connect
-- 📫 Feel free to explore my repositories or reach out through GitHub!
-
+📫 tamar.kalmus@gmail.com
